@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+    <title>Knowledge Search</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.0/css/font-awesome.min.css">
+
+    <!-- Bootstrap core CSS -->
+    <link href="{{ url_for('static', filename='css/bootstrap.min.css')}}" rel="stylesheet">
+
+    <!-- Material Design Bootstrap -->
+    <link href="{{ url_for('static', filename='css/mdb.css')}}" rel="stylesheet">
+
+    <!-- Template styles -->
+    <link href="{{ url_for('static', filename='css/style.css')}}" rel="stylesheet">
+
+</head>
+
+<body>
+
+
+    <!--Navbar-->
+    <nav class="navbar navbar-dark navbar-fixed-top scrolling-navbar">
+
+        <!-- Collapse button-->
+        <button class="navbar-toggler hidden-sm-up" type="button" data-toggle="collapse" data-target="#collapseEx">
+            <i class="fa fa-bars"></i>
+        </button>
+
+        <div class="container">
+
+            <!--Collapse content-->
+            <div class="collapse navbar-toggleable-xs" id="collapseEx">
+                <!--Navbar Brand-->
+                <a class="navbar-brand" href="http://knowledgesearch.us/">Knowledge Search</a>
+                <!--Links-->
+                <ul class="nav navbar-nav">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="#bottom"> About<span class="sr-only">(current)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="http://compstorylab.org/share/papers/ibrahim2016a/index.html" target="_blank">Research</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="http://markibrahim.me/wiki-search/" target="_blank">Deck</a>
+                    </li>
+                </ul>
+            </div>
+            <!--/.Collapse content-->
+
+        </div>
+
+    </nav>
+    <!--/.Navbar-->
+
+    <!--Mask-->
+    <div class="view hm-black-strong">
+        <div class="full-bg-img flex-center">
+            <ul class="">
+                <li>
+                    <div id="viz"></div>
+                </li>
+                <li>
+                    <img src="{{ url_for('static', filename='img/try_guitar.png')}}">
+                <form class="form-group waves-effect" style="color: #FFFF;" method="POST">
+                    <input class="input-sm" type="text" style="color: #FFFF;"  placeholder="Search Knowledge" name="title" autocomplete="off">
+                </form>
+                </li>
+                <li>
+                    <p style="font-size: 1.25rem; color:rgba(255, 255, 255, 0.21);">a graph-based search engine powered by Wikipedia</p>
+                </li>
+                <li>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <!--/.Mask-->
+
+    <!--Footer-->
+    <footer class="page-footer center-on-small-only">
+
+        <!--Footer Links-->
+        <div class="container-fluid">
+            <div class="row">
+
+                <!--First column-->
+                <div class="col-md-3 col-md-offset-1">
+                    <h5 class="title">Knowledge Search</h5>
+                    <!--marks bottom for about link in header-->
+                    <a name="bottom">
+                    <p>a graph-based search engine powered by Wikipedia</p>
+
+                </div>
+                <!--/.First column-->
+
+                <hr class="hidden-md-up">
+
+                <!--Second column-->
+                <div class="col-md-2 col-md-offset-1">
+                    <h5 class="title">Research</h5>
+                    <ul>
+                        <li><a href="http://compstorylab.org/share/papers/ibrahim2016a/index.html" target="_blank">Network Topology</a></li>
+                        <li><a href="http://arxiv.org/abs/1605.00309" target="_blank">Paper on arXiv</a></li>
+                    </ul>
+                </div>
+                <!--/.Second column-->
+
+                <hr class="hidden-md-up">
+
+                <!--Third column-->
+                <div class="col-md-2"style="text-align: center;">
+                    <h5 class="title">Github</h5>
+                    <ul>
+                        <li ><a href="https://github.com/marksibrahim/knowledge_search" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a></li>
+                    </ul>
+                </div>
+                <!--/.Third column-->
+
+                <hr class="hidden-md-up">
+
+                <!--Fourth column-->
+                <div class="col-md-2" style="text-align: center;">
+                    <h5 class="title">Deck</h5>
+                    <ul>
+                        <li ><a href="http://markibrahim.me/wiki-search/" target="_blank"><i class="fa fa-play-circle" aria-hidden="true"></i></a></li>
+                        <li><a href="#!"></a></li>
+                        <li><a href="#!"></a></li>
+                        <li><a href="#!"></a></li>
+                    </ul>
+                </div>
+                <!--/.Fourth column-->
+
+            </div>
+        </div>
+        <!--/.Footer Links-->
+
+        <hr>
+
+        <!--Call to action-->
+        <div class="call-to-action">
+            <ul>
+            </ul>
+        </div>
+        <!--/.Call to action-->
+
+        <!--Copyright-->
+        <div class="footer-copyright">
+            <div class="container-fluid">
+                © 2016 Copyright: <a href="http://markibrahim.me/"> Mark Ibrahim </a>
+
+            </div>
+        </div>
+        <!--/.Copyright-->
+
+    </footer>
+    <!--/.Footer-->
+
+
+    <!-- SCRIPTS -->
+
+    <!-- JQuery -->
+    <script type="text/javascript" src="{{ url_for('static', filename='js/jquery-2.2.3.min.js')}}"></script>
+
+    <!-- Bootstrap tooltips -->
+    <script type="text/javascript" src="{{ url_for('static', filename='js/tether.min.js')}}"></script>
+
+    <!-- Bootstrap core JavaScript -->
+    <script type="text/javascript" src="{{ url_for('static', filename='js/bootstrap.min.js')}}"></script>
+
+    <!-- MDB core JavaScript -->
+    <script type="text/javascript" src="{{ url_for('static', filename='js/mdb.min.js')}}"></script>
+
+    <!-- Loading overlay on form submit -->
+    <style>
+        #loading-overlay {
+            display: none;
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.75);
+            z-index: 9999;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color: #fff;
+            font-size: 1.4rem;
+        }
+        #loading-overlay.active { display: flex; }
+        .spinner {
+            width: 56px; height: 56px;
+            border: 6px solid rgba(255,255,255,0.3);
+            border-top-color: #fff;
+            border-radius: 50%;
+            animation: spin 0.9s linear infinite;
+            margin-bottom: 18px;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+    <div id="loading-overlay">
+        <div class="spinner"></div>
+        <p>Searching Wikipedia&hellip;</p>
+        <p style="font-size:0.9rem; opacity:0.6;">Building your knowledge graph&nbsp;&mdash;&nbsp;this takes ~15 seconds</p>
+    </div>
+    <script>
+        document.querySelector('form').addEventListener('submit', function(e) {
+            var val = document.querySelector('input[name="title"]').value.trim();
+            if (val.length > 0) {
+                document.getElementById('loading-overlay').classList.add('active');
+            }
+        });
+    </script>
+
+</body>
+
+</html>
