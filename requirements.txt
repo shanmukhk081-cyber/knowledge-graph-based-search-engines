@@ -1,0 +1,11 @@
+Flask>=2.3
+elasticsearch>=7.0,<8.0
+py2neo>=2021.2
+numpy>=1.24
+pandas>=2.0
+mwviews>=0.2.1
+pytest>=7.0
+python-dateutil>=2.9
+pytz>=2024.1
+requests>=2.31
+click>=8.1
